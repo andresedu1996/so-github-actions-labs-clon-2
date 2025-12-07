@@ -1,0 +1,23 @@
+{
+  "name": "so-cicd-app",
+  "version": "1.0.0",
+  "description": "Aplicación simple para laboratorio de SO y CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "echo \"No hay linter configurado\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
